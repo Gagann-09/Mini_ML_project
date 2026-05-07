@@ -1,0 +1,17 @@
+# Ignore environment and auto-generated files
+__pycache__/
+venv/
+*.pyc
+.vscode/
+
+# Ignore auto-generated models and logs
+*.pkl
+*.jsonl
+training_stats.json
+shap_importance.json
+
+# Ignore generated visualization images
+*.png
+
+# Ignore Claude instructions
+CLAUDE.md
